@@ -1,0 +1,170 @@
+{
+ "market_stalls": {
+  "source": "https://static.poly.pizza/336fbda1-a644-4deb-b980-7b27a368bdeb.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 249412
+ },
+ "market_stalls_v2": {
+  "source": "https://static.poly.pizza/5db05200-3d40-4d9b-b1b1-7ffec481e1b4.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 142592
+ },
+ "market_stand_a": {
+  "source": "https://static.poly.pizza/e2633001-4cf5-46fa-ac68-575c9954f4ba.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 84992
+ },
+ "market_stand_b": {
+  "source": "https://static.poly.pizza/8927a168-7f28-4f44-8a8e-e951aeffdf89.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 63640
+ },
+ "village_market": {
+  "source": "https://static.poly.pizza/d99b4be3-5157-4dda-b308-ad77acbe8801.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 385312
+ },
+ "umbrella": {
+  "source": "https://static.poly.pizza/3cd4f974-c770-40d2-a788-69fe84f7ae8c.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 10924
+ },
+ "parasol_rw": {
+  "source": "https://static.poly.pizza/6c5af3c4-aa1a-4cd2-b181-be06f6567ccb.glb",
+  "license": "CC-BY 3.0",
+  "author": "S. Paul Michael",
+  "bytes": 26100
+ },
+ "canopy": {
+  "source": "https://static.poly.pizza/388d0e90-96b0-4de4-b8dc-5074b8019e93.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 31372
+ },
+ "fruit_crate": {
+  "source": "https://static.poly.pizza/a47a49e0-90df-4d75-9ca6-ad00aeeae02f.glb",
+  "license": "CC0",
+  "author": "BlenderVoyage",
+  "bytes": 15840
+ },
+ "crate_lettuce": {
+  "source": "https://static.poly.pizza/09012065-5583-42a4-bb5a-35d5099b5d7f.glb",
+  "license": "CC0",
+  "author": "Kay Lousberg",
+  "bytes": 92604
+ },
+ "crate_tomatoes": {
+  "source": "https://static.poly.pizza/ae678f90-d1b5-4ed3-9bb9-ef313cd06113.glb",
+  "license": "CC0",
+  "author": "Kay Lousberg",
+  "bytes": 105096
+ },
+ "crate_carrots": {
+  "source": "https://static.poly.pizza/9e06e8fa-6e02-4854-ae75-beeca3fb22b2.glb",
+  "license": "CC0",
+  "author": "Kay Lousberg",
+  "bytes": 86372
+ },
+ "banana_bundle": {
+  "source": "https://static.poly.pizza/71b5ab36-4d96-498e-85f5-5c6b6777b5f7.glb",
+  "license": "CC0",
+  "author": "BlenderVoyage",
+  "bytes": 27868
+ },
+ "watermelon": {
+  "source": "https://static.poly.pizza/cc2eae35-27e2-4924-8b45-cf5e16c42a7e.glb",
+  "license": "CC0",
+  "author": "Kenney",
+  "bytes": 100624
+ },
+ "cabbage": {
+  "source": "https://static.poly.pizza/0b83e9ba-43be-4b28-8d21-7adfb3500997.glb",
+  "license": "CC0",
+  "author": "Kenney",
+  "bytes": 12344
+ },
+ "stool": {
+  "source": "https://static.poly.pizza/89768f64-f800-4dd9-951b-0dc72c1c0db7.glb",
+  "license": "CC0",
+  "author": "iPoly3D",
+  "bytes": 12908
+ },
+ "fish": {
+  "source": "https://static.poly.pizza/6805b99c-5fd7-4aab-bf57-3bb645e1108a.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 81508
+ },
+ "steak": {
+  "source": "https://static.poly.pizza/a0b033e8-fb7b-4dc9-9ab5-25d5ce1f645e.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 25312
+ },
+ "bags": {
+  "source": "https://static.poly.pizza/5a6e6186-ab59-4c81-a5e1-9beb5e1bb8e9.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 21124
+ },
+ "cart": {
+  "source": "https://static.poly.pizza/94b32c91-4d46-4172-aadd-10176a4eb543.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 108660
+ },
+ "lantern": {
+  "source": "https://static.poly.pizza/ecbc7b04-09ca-4068-bb3c-4e5ce1163c9a.glb",
+  "license": "CC0",
+  "author": "Kay Lousberg",
+  "bytes": 29616
+ },
+ "vespa": {
+  "source": "https://static.poly.pizza/b771a0df-3c43-42a9-b0dd-6e3d10a83b31.glb",
+  "license": "CC-BY 3.0",
+  "author": "Jasmine Roberts",
+  "bytes": 89624
+ },
+ "motorcycle": {
+  "source": "https://static.poly.pizza/f7635710-7cfa-4768-ad70-8366ab485358.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 109608
+ },
+ "non_la": {
+  "source": "https://static.poly.pizza/c0bc7e3b-ed27-4cf3-b6d0-12fd66c4c6e0.glb",
+  "license": "CC-BY 3.0",
+  "author": "Republic Clone",
+  "bytes": 3468
+ },
+ "kitchen_scale": {
+  "source": "https://static.poly.pizza/91f87ad9-4ae7-42cb-9b53-8ba85e458886.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 13016
+ },
+ "string_lights": {
+  "source": "https://static.poly.pizza/fad99fea-17dd-48ed-b25b-aebe46f2d51b.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 112844
+ },
+ "CorrugatedSteel005": {
+  "source": "https://ambientcg.com/get?file=CorrugatedSteel005_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 2912030
+ },
+ "Tiles074": {
+  "source": "https://ambientcg.com/get?file=Tiles074_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 1843072
+ }
+}

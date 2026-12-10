@@ -1,0 +1,146 @@
+{
+ "chandelier_cn": {
+  "source": "https://polyhaven.com/a/chinese_chandelier",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2158276
+ },
+ "chandelier_01": {
+  "source": "https://polyhaven.com/a/Chandelier_01",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 1304620
+ },
+ "ceiling_lamp": {
+  "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 433628
+ },
+ "arm_chair": {
+  "source": "https://polyhaven.com/a/modern_arm_chair_01",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2696224
+ },
+ "office_chair_lp": {
+  "source": "https://static.poly.pizza/ac2301f3-af86-435a-885a-d8f1a32f9f76.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 115760
+ },
+ "office_desk": {
+  "source": "https://polyhaven.com/a/metal_office_desk",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 1601016
+ },
+ "table_big_lp": {
+  "source": "https://static.poly.pizza/0286d99a-fc62-411f-ac94-fcb006a210d9.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 52208
+ },
+ "projector_screen": {
+  "source": "https://polyhaven.com/a/projector_screen",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 3105860
+ },
+ "mic": {
+  "source": "https://static.poly.pizza/b6976679-945a-4914-8857-093a0c6ecb18.glb",
+  "license": "CC0",
+  "author": "iPoly3D",
+  "bytes": 62580
+ },
+ "column_lp": {
+  "source": "https://static.poly.pizza/5239f88f-e30b-452b-a19e-89745d580b1e.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 30328
+ },
+ "houseplant_lp": {
+  "source": "https://static.poly.pizza/1683c0b1-4dd9-4d45-910e-cf3e46f163f5.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 16636
+ },
+ "flag_lp": {
+  "source": "https://static.poly.pizza/4cd7e950-9c30-4005-8a7d-81b4d555715e.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 14396
+ },
+ "castle_door": {
+  "source": "https://polyhaven.com/a/large_castle_door",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 3268628
+ },
+ "street_lamp_02": {
+  "source": "https://polyhaven.com/a/street_lamp_02",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2171492
+ },
+ "car_sedan": {
+  "source": "https://static.poly.pizza/59a67a6c-490e-472e-bae6-5a4d2541f1c7.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 164752
+ },
+ "car_2": {
+  "source": "https://static.poly.pizza/d35173c8-6078-4367-8f87-b1f2599f0bb7.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 174320
+ },
+ "car_suv": {
+  "source": "https://static.poly.pizza/e5fbf2ee-5c9e-47d5-8ab6-80cacd463baa.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 181608
+ },
+ "bench_painted": {
+  "source": "https://polyhaven.com/a/painted_wooden_bench",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 1988604
+ },
+ "palm_lp": {
+  "source": "https://static.poly.pizza/4c17decd-3087-4afe-9611-cfd92cca47cd.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 118032
+ },
+ "Marble012": {
+  "source": "https://ambientcg.com/get?file=Marble012_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 2099645
+ },
+ "Wood051": {
+  "source": "https://ambientcg.com/get?file=Wood051_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 3135731
+ },
+ "Carpet013": {
+  "source": "https://ambientcg.com/get?file=Carpet013_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 5973638
+ },
+ "PaintedPlaster017": {
+  "source": "https://ambientcg.com/get?file=PaintedPlaster017_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 1687145
+ },
+ "Granite002A": {
+  "source": "https://ambientcg.com/get?file=Granite002A_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 2310111
+ }
+}

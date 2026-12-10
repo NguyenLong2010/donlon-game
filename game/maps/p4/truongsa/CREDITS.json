@@ -1,0 +1,428 @@
+{
+ "jersey_barrier": {
+  "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2927060
+ },
+ "fuel_drum": {
+  "source": "https://polyhaven.com/a/Barrel_01",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 691976
+ },
+ "barrel_03": {
+  "source": "https://polyhaven.com/a/barrel_03",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 573192
+ },
+ "generator": {
+  "source": "https://polyhaven.com/a/portable_generator",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 4185572
+ },
+ "pipes": {
+  "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 4818080
+ },
+ "military_crate": {
+  "source": "https://polyhaven.com/a/old_military_crate",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2491344
+ },
+ "wooden_crate": {
+  "source": "https://polyhaven.com/a/wooden_crate_01",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2274900
+ },
+ "rock_07": {
+  "source": "https://polyhaven.com/a/rock_07",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2183012
+ },
+ "rock_09": {
+  "source": "https://polyhaven.com/a/rock_09",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 1963436
+ },
+ "shrub_03": {
+  "source": "https://polyhaven.com/a/shrub_03",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 1625892
+ },
+ "lab_desk": {
+  "source": "https://polyhaven.com/a/metal_office_desk",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 1601016
+ },
+ "metal_rack": {
+  "source": "https://polyhaven.com/a/worn_metal_rack",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2008104
+ },
+ "roller_door": {
+  "source": "https://polyhaven.com/a/rollershutter_door",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2340920
+ },
+ "security_light": {
+  "source": "https://polyhaven.com/a/security_light",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2976332
+ },
+ "jerrycan": {
+  "source": "https://polyhaven.com/a/metal_jerrycan_green",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2651316
+ },
+ "propane_tank": {
+  "source": "https://polyhaven.com/a/propane_tank",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2213124
+ },
+ "aircon": {
+  "source": "https://polyhaven.com/a/exterior_aircon_unit",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 7664524
+ },
+ "security_camera": {
+  "source": "https://polyhaven.com/a/security_camera_01",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2278736
+ },
+ "lifebuoy": {
+  "source": "https://polyhaven.com/a/lifebuoy",
+  "license": "CC0",
+  "author": "Poly Haven",
+  "bytes": 2620528
+ },
+ "palm_a": {
+  "source": "https://static.poly.pizza/4c17decd-3087-4afe-9611-cfd92cca47cd.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 118032
+ },
+ "palm_b": {
+  "source": "https://static.poly.pizza/21d44b5b-efef-4abd-96ad-fc59e4ad373b.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 115980
+ },
+ "palm_c": {
+  "source": "https://static.poly.pizza/66cd7d94-abba-471e-8d8b-c8ad30aa5c70.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 111876
+ },
+ "palm_clump": {
+  "source": "https://static.poly.pizza/88fb0209-5e1e-4cb0-9d11-112e6140ab13.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 1120784
+ },
+ "coconut_palm": {
+  "source": "https://static.poly.pizza/8f6cf878-c10b-4d28-b38c-45e09d079031.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 2384288
+ },
+ "bushes": {
+  "source": "https://static.poly.pizza/11bcb3a1-5901-402c-9863-75988b9e21d8.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 472900
+ },
+ "barracks_a": {
+  "source": "https://static.poly.pizza/9108426b-8df8-4427-a6fe-169c68605ced.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 79112
+ },
+ "barracks_b": {
+  "source": "https://static.poly.pizza/4dd57aa3-e10b-43c8-9661-080167b1e060.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 226912
+ },
+ "barracks_c": {
+  "source": "https://static.poly.pizza/aa317363-cacd-48c5-8f9a-468133e73e24.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 583772
+ },
+ "sandbag_trench": {
+  "source": "https://static.poly.pizza/96654c1e-dbc8-4bbc-a1c0-0dfacd8e9d93.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 131468
+ },
+ "sandbag_small": {
+  "source": "https://static.poly.pizza/00e71997-0e9f-4083-9507-3935639996c7.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 66628
+ },
+ "watchtower_a": {
+  "source": "https://static.poly.pizza/af1eb6e4-a1b9-415f-bb4d-6098c4a70b40.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 53188
+ },
+ "watchtower_b": {
+  "source": "https://static.poly.pizza/44e04449-9ea6-4daf-bfb9-2f2cc09aecd2.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 189788
+ },
+ "watchtower_c": {
+  "source": "https://static.poly.pizza/af9ebe34-f519-48eb-9185-3e2c76405697.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 96872
+ },
+ "container": {
+  "source": "https://static.poly.pizza/e56c8efb-940f-4150-9bf8-d468c0165116.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 57020
+ },
+ "container_red": {
+  "source": "https://static.poly.pizza/98061c7f-e85a-4b19-98ee-391e0a2263cd.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 58932
+ },
+ "container_building": {
+  "source": "https://static.poly.pizza/a5a8487c-a09f-473b-b5a7-fae74832404e.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 245716
+ },
+ "roof_radar": {
+  "source": "https://static.poly.pizza/ac218d89-a903-4cc1-aa32-bd70262cda76.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 43908
+ },
+ "radar_dish": {
+  "source": "https://static.poly.pizza/f173b900-d1d0-43fe-ad48-7376f5d87425.glb",
+  "license": "CC-BY 3.0",
+  "author": "Paul Spooner",
+  "bytes": 287436
+ },
+ "satellite_dish": {
+  "source": "https://static.poly.pizza/fe210307-ac7b-48b1-a891-c3f41f76fb2b.glb",
+  "license": "CC0",
+  "author": "Kenney",
+  "bytes": 27676
+ },
+ "antenna": {
+  "source": "https://static.poly.pizza/08f832ca-e268-4834-9711-d03986f042e8.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 15380
+ },
+ "roof_antenna": {
+  "source": "https://static.poly.pizza/f11fe705-f599-4b9f-8a1b-3b1fb81b40a6.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 29380
+ },
+ "radio_tower": {
+  "source": "https://static.poly.pizza/07fcb8b1-e21d-447f-af83-fc769d808123.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 102764
+ },
+ "lighthouse": {
+  "source": "https://static.poly.pizza/b636f408-b481-4316-8fd5-cf6b784be2f3.glb",
+  "license": "CC0",
+  "author": "MaverickFX",
+  "bytes": 279292
+ },
+ "lighthouse_b": {
+  "source": "https://static.poly.pizza/d20bd92c-e18d-4d3d-83bd-2bb2c1a77cf5.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 196792
+ },
+ "flag": {
+  "source": "https://static.poly.pizza/4cd7e950-9c30-4005-8a7d-81b4d555715e.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 14396
+ },
+ "patrol_boat": {
+  "source": "https://static.poly.pizza/3b5c82a5-b06e-4408-9db9-0d953ca1028a.glb",
+  "license": "CC-BY 3.0",
+  "author": "Zsky",
+  "bytes": 69892
+ },
+ "dock_long": {
+  "source": "https://static.poly.pizza/4c55ba08-c218-4526-bfdc-3f6a0a2b7e7f.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 93012
+ },
+ "docks": {
+  "source": "https://static.poly.pizza/a34d55ba-16d6-4951-9126-8c15315cb6e4.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 472544
+ },
+ "barrier_large": {
+  "source": "https://static.poly.pizza/1533a896-a4db-4ca5-aa04-51dec1da46ad.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 107332
+ },
+ "barrier_fixed": {
+  "source": "https://static.poly.pizza/6a60b8f9-b75b-462f-88b9-b47bc62aa29d.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 146784
+ },
+ "traffic_barrier": {
+  "source": "https://static.poly.pizza/bb0861ab-63dd-4f72-8697-f75b8a2e3d93.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 25904
+ },
+ "metal_fence": {
+  "source": "https://static.poly.pizza/94d06743-b682-4a86-9bba-499c351282b7.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 89540
+ },
+ "water_tower": {
+  "source": "https://static.poly.pizza/abaa700a-0aaf-4baa-aa8b-b29d1fc12a0a.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 63428
+ },
+ "water_tank": {
+  "source": "https://static.poly.pizza/90ce7828-ec94-4b41-9e44-e524af7aafa5.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 35380
+ },
+ "solar_panel": {
+  "source": "https://static.poly.pizza/7a7d151e-b40a-4f5f-9372-7d5c9fb18072.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 43724
+ },
+ "solar_flat": {
+  "source": "https://static.poly.pizza/f42478ff-bce3-40f7-9373-aea898515abc.glb",
+  "license": "CC0",
+  "author": "michu",
+  "bytes": 27012
+ },
+ "server_rack": {
+  "source": "https://static.poly.pizza/a9b585dc-68f4-4a3b-a6b2-ec729cb92aa3.glb",
+  "license": "CC-BY 3.0",
+  "author": "Jeremy Eyring",
+  "bytes": 1822516
+ },
+ "monitor": {
+  "source": "https://static.poly.pizza/167a91d0-f44e-446e-8600-ff85d2e12c6e.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 7716
+ },
+ "door_lp": {
+  "source": "https://static.poly.pizza/ec05b3f9-a62d-4c54-8406-aff898ecb495.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 23696
+ },
+ "metal_door": {
+  "source": "https://static.poly.pizza/44e4f447-5ba2-4ab9-ab5d-33d3b3c1f5de.glb",
+  "license": "CC-BY 3.0",
+  "author": "dook",
+  "bytes": 65460
+ },
+ "jail": {
+  "source": "https://static.poly.pizza/c7e777a9-889f-4862-a06f-86e86f7f4c02.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 98728
+ },
+ "barrel_lp": {
+  "source": "https://static.poly.pizza/df9e4b83-758a-4fc7-b311-70fc949ed7ff.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 52384
+ },
+ "gas_can": {
+  "source": "https://static.poly.pizza/1f4c22b1-2ed8-4b1b-9f43-46610b265239.glb",
+  "license": "CC0",
+  "author": "Quaternius",
+  "bytes": 45724
+ },
+ "wind_turbine": {
+  "source": "https://static.poly.pizza/e6b02958-8f16-423e-8322-036b5379ef0b.glb",
+  "license": "CC-BY 3.0",
+  "author": "Poly by Google",
+  "bytes": 15996
+ },
+ "Ground054": {
+  "source": "https://ambientcg.com/get?file=Ground054_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 4753988
+ },
+ "Concrete034": {
+  "source": "https://ambientcg.com/get?file=Concrete034_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 1308890
+ },
+ "PaintedMetal004": {
+  "source": "https://ambientcg.com/get?file=PaintedMetal004_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 3718684
+ },
+ "Metal064": {
+  "source": "https://ambientcg.com/get?file=Metal064_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 2876610
+ },
+ "MetalPlates006": {
+  "source": "https://ambientcg.com/get?file=MetalPlates006_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 2287320
+ },
+ "DiamondPlate008A": {
+  "source": "https://ambientcg.com/get?file=DiamondPlate008A_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 3638452
+ },
+ "Grass004": {
+  "source": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+  "license": "CC0",
+  "author": "ambientCG",
+  "bytes": 6081661
+ }
+}
