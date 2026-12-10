@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minecraft: Dôn &amp; Lôn — Story Mode</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="view"></div>
+
+<!-- ================= HUD ================= -->
+<div id="hud">
+  <div id="crosshair"></div>
+  <div id="topLeft">
+    <div class="tag"><b id="areaName"></b><span id="coords"></span></div>
+    <div id="chapterBar"><span id="chapterLabel"></span><div class="pbar"><i id="chapterFill"></i></div></div>
+  </div>
+  <div id="questTracker"><small>NHIỆM VỤ · <kbd>J</kbd> nhật ký</small><b id="qtTitle"></b><p id="qtDesc"></p></div>
+  <div id="bossBars" style="display:none"></div>
+  <div id="combatHud" style="display:none">
+    <div id="bossPanel"><div class="bp-head"><b id="bpName"></b><span id="bpPhase"></span></div><div class="bp-bar"><i class="trail"></i><i class="fill"></i><div class="marks"></div></div><span id="bpHp"></span></div>
+    <div id="minionList"></div>
+    <div id="allyFrames"></div>
+  </div>
+  <div id="targetFrame" style="display:none"><b></b><div class="tf-bar"><i></i></div><span class="tf-st"></span></div>
+  <div id="chargeRing" style="display:none"></div>
+  <div id="abilities" style="display:none"></div>
+  <div id="bottom">
+    <div id="heldName"></div>
+    <div id="stats"><div id="hearts"></div><div id="stamina"><i id="staminaFill"></i></div></div>
+    <div id="hotbar"></div>
+  </div>
+  <div id="prompt"></div>
+  <div id="hint"></div>
+  <div id="banner" class="banner"></div>
+  <div id="toasts"></div>
+  <div id="waypoint" style="display:none"><b>▼</b><span></span></div>
+  <div id="saveIcon">💾 Đã lưu</div>
+  <div id="keysHelp"><kbd>Di chuột</kbd>/<kbd>←→↑↓</kbd> xoay camera <kbd>WASD</kbd> đi <kbd>Space</kbd> nhảy <kbd>Shift</kbd> chạy <kbd>Chuột trái</kbd> đào/đánh <kbd>Chuột phải</kbd>/<kbd>Q</kbd> đặt <kbd>E</kbd> tương tác <kbd>I</kbd> đồ <kbd>J</kbd> nhiệm vụ <kbd>F</kbd>+hướng né <kbd>C</kbd> khiên (giơ đúng lúc = phản đòn) <kbd>Chuột phải</kbd> đòn mạnh <kbd>R</kbd> Song Hỏa <kbd>L</kbd> bật/tắt giáp Lôn <kbd>H</kbd> helmet <kbd>Z</kbd> dash <kbd>X</kbd> guard <kbd>V</kbd> twin strike <kbd>B</kbd> overdrive <kbd>Tab</kbd> khoá mục tiêu <kbd>K</kbd> luyện tập (Sandbox/Đảo) <kbd>Esc</kbd> tạm dừng</div>
+</div>
+<div id="dmgFlash"></div>
+<div id="chapterCard"></div>
+<div id="letterbox"><i></i><i></i></div>
+<div id="skipHint"><kbd>Enter</kbd> bỏ qua cutscene</div>
+<div id="caption"></div>
+<div id="fader"></div>
+<div id="clickToPlay"><div>🖱️ Di chuột để xoay camera — nhấp vào màn hình để khoá chuột và xoay không giới hạn<small>Phím mũi tên cũng xoay được · Esc: tạm dừng</small></div></div>
+
+<!-- ================= Dialogue ================= -->
+<div id="dialogue">
+  <img id="dlgPortrait" alt="">
+  <div class="dlg-body">
+    <div id="dlgName"></div>
+    <div id="dlgText"></div>
+    <div id="dlgChoices"></div>
+    <div id="dlgHint"></div>
+  </div>
+</div>
+
+<!-- ================= Menus ================= -->
+<div id="mainMenu" class="screen">
+  <div class="menu-panel">
+    <h1 class="logo"><span>MINECRAFT</span><em>DÔN &amp; LÔN</em><small>— STORY MODE —</small></h1>
+    <button id="btnStory" class="mc-btn big">▶ Chơi Story Mode (mới)</button>
+    <button id="btnContinue" class="mc-btn big">⟳ Tiếp tục game<small id="continueInfo"></small></button>
+    <button id="btnChapters" class="mc-btn">☰ Chương đã mở khoá</button>
+    <div class="row p2row">
+      <button id="btnPart2" class="mc-btn big p2">Phần 2: Đảo Đầu Lâu</button>
+      <button id="btnPart2New" class="mc-btn small" style="display:none" title="Chơi lại Phần 2 từ đầu">⟲</button>
+    </div>
+    <small id="part2Info" class="p2info"></small>
+    <button id="btnIsland" class="mc-btn">🏝 Đảo Đầu Lâu <small>Khám phá tự do (không cốt truyện)</small></button>
+    <div class="row p2row">
+      <button id="btnPart3" class="mc-btn big p3">Phần 3: The Island Conspiracy</button>
+      <button id="btnPart3Chapters" class="mc-btn small" style="display:none" title="Chọn chương Phần 3">☰</button>
+      <button id="btnPart3New" class="mc-btn small" style="display:none" title="Chơi lại Phần 3 từ đầu">⟲</button>
+    </div>
+    <small id="part3Info" class="p2info p3info"></small>
+    <button id="btnIsland3" class="mc-btn">🌫 Đảo Bí Ẩn <small>Khám phá bản đồ Phần 3 tự do (không cốt truyện)</small></button>
+    <button id="btnVietnam" class="mc-btn">🇻🇳 Cao đẳng Kỹ thuật - Công nghệ Đai Nồng <small>Cổng, nhà vàng, dãy hành lang và căn cứ bí mật</small></button>
+    <div class="row p2row">
+      <button id="btnPart4" class="mc-btn big p4">Phần 4: ULTRA-MAN — The Trường Sa Incident</button>
+      <button id="btnPart4New" class="mc-btn small" style="display:none" title="Chơi lại Phần 4 từ đầu">⟲</button>
+    </div>
+    <small id="part4Info" class="p2info"></small>
+    <button id="btnHanoi" class="mc-btn p4">🏛 Hội trường Hà Nội <small>Khu họp khẩn cấp · môi trường Phần 4</small></button>
+    <button id="btnTruongSa" class="mc-btn p4">🏝 Trường Sa hư cấu <small>Bờ biển · công trình ngoài · nghiên cứu · trung tâm</small></button>
+    <button id="btnLonArmor" class="mc-btn p4">🔥 Lôn — Hỏa Ảnh / Song Hỏa <small>Preview gameplay · H: helmet · R/Z/X/V/B: kỹ năng</small></button>
+    <div class="row">
+      <button id="btnSandbox" class="mc-btn">⛏ Sandbox (xây tự do)</button>
+      <button id="btnTrailer" class="mc-btn">🎬 Xem trailer</button>
+    </div>
+    <div class="row">
+      <button id="btnSettings" class="mc-btn">⚙ Tuỳ chọn</button>
+      <button id="btnCredits" class="mc-btn">★ Credits</button>
+      <button id="btnDelete" class="mc-btn danger">✖ Xoá save</button>
+    </div>
+    <p class="foot">Thoát game: đóng tab trình duyệt (tiến trình đã tự lưu).</p>
+    <p id="storageWarn" class="warn" style="display:none">⚠ Trình duyệt chặn localStorage — tiến trình chỉ được giữ trong phiên này.</p>
+    <p class="foot">Game voxel fan-made, không liên kết với Mojang/Microsoft. Texture & âm thanh tự tạo.</p>
+  </div>
+</div>
+<div id="chapterMenu" class="screen">
+  <div class="menu-panel wide"><h2>Chương đã mở khoá</h2><div id="chapterList"></div><button class="mc-btn" data-back="chapterMenu">← Quay lại</button></div>
+</div>
+<div id="part3Chapters" class="screen">
+  <div class="menu-panel wide"><h2>Phần 3 — Chọn chương</h2><p class="sub">Chơi lại một chương đã mở khoá. Tiến trình từ chương đó trở đi sẽ được chơi lại (save Phần 3 được cập nhật).</p><div id="p3ChapterList"></div><button class="mc-btn" data-back="part3Chapters">← Quay lại</button></div>
+</div>
+<div id="creditsMenu" class="screen top">
+  <div class="menu-panel wide credits"><h2>Credits</h2>
+    <h3>MINECRAFT: DÔN &amp; LÔN</h3><p>Game voxel fan-made — cốt truyện, nhân vật Dôn, Lôn, Nhôn, Chôn, Đạt, Sơn do người chơi sáng tạo.</p>
+    <h3>Phần 3 — The Island Conspiracy</h3><p>Lấy cảm hứng từ không khí survival-horror; mọi nhân vật, địa danh và sự kiện trong game là hư cấu.</p>
+    <p>Mô hình 3D Alan Đi Bộ, Iron Man, Mr. X: bộ mô hình nhân vật do người chơi cung cấp (D:\Minecraft_Don_Lon_Character_Models). Salaza, lính, phù thủy, kiểm lâm, lính Mỹ, giáp sắt vụn: mô hình voxel tự tạo.</p>
+    <h3>Âm thanh &amp; nhạc</h3><p>Hiệu ứng âm thanh: Kenney (CC0) + âm tự tổng hợp. Nhạc nền: các bản CC0 từ OpenGameArt (xem music/LICENSE-CC0.txt).</p>
+    <h3>Kỹ thuật</h3><p>three.js (MIT). Texture khối vẽ bằng code.</p>
+    <p class="foot">Không liên kết với Mojang/Microsoft hay bất kỳ hãng game/nghệ sĩ nào.</p>
+    <button class="mc-btn" data-back="creditsMenu">← Quay lại</button>
+  </div>
+</div>
+<div id="settingsMenu" class="screen top">
+  <div class="menu-panel"><h2>Tuỳ chọn</h2>
+    <label class="set">Âm lượng tổng <input id="setVolume" type="range" min="0" max="1" step="0.05"></label>
+    <label class="set">Nhạc nền <input id="setMusic" type="range" min="0" max="1" step="0.05"></label>
+    <label class="set">Độ nhạy chuột <input id="setSens" type="range" min="0.3" max="2.5" step="0.1"></label>
+    <label class="set">Hiệu ứng (SFX) <input id="setSfx" type="range" min="0" max="1" step="0.05"></label>
+    <label class="set">Đồ hoạ <select id="setGfx"><option value="low">Thấp (máy yếu)</option><option value="med">Trung bình</option><option value="high">Cao</option></select></label>
+    <label class="set chk"><input id="setMute" type="checkbox"> Tắt tiếng</label>
+    <button id="btnTestSound" class="mc-btn">♪ Thử âm thanh</button>
+    <details><summary>Phím điều khiển</summary>
+      <table class="keys">
+        <tr><td>W A S D</td><td>Di chuyển · Shift: chạy · Space: nhảy</td></tr>
+        <tr><td>Chuột</td><td>Xoay camera · Chuột trái: tấn công/combo · Chuột phải: đòn mạnh</td></tr>
+        <tr><td>E</td><td>Nói chuyện / tương tác</td></tr>
+        <tr><td>C · F</td><td>Giơ khiên (đỡ / phản đòn) · Né</td></tr>
+        <tr><td>R · Z · X · V · B</td><td>Lôn — Pulse · Dash · Guard · Twin Strike · Overdrive</td></tr>
+        <tr><td>L · H</td><td>Bật/tắt Hỏa Ảnh — Song Hỏa Armor · mở/đóng helmet</td></tr>
+        <tr><td>Q · X</td><td>Sơn: triệu hồi lính · giáp ảo (Phần 3, chương 5)</td></tr>
+        <tr><td>U</td><td>Đạt: bật/tắt bộ giáp ULTRA-MAN sau khi mở khoá (Phần 3)</td></tr>
+        <tr><td>Tab</td><td>Khoá mục tiêu</td></tr>
+        <tr><td>1–9 · I · J</td><td>Chọn vật phẩm · Túi đồ · Nhật ký nhiệm vụ</td></tr>
+        <tr><td>Enter · Esc</td><td>Bỏ qua cutscene · Tạm dừng</td></tr>
+      </table>
+    </details>
+    <button class="mc-btn" data-back="settingsMenu">← Xong</button>
+  </div>
+</div>
+<div id="pauseMenu" class="screen dim">
+  <div class="menu-panel"><h2>Tạm dừng</h2>
+    <button id="btnResume" class="mc-btn big">Tiếp tục chơi</button>
+    <button id="btnPauseRestart" class="mc-btn" style="display:none">⟲ Khởi động lại checkpoint</button>
+    <button id="btnPauseQuest" class="mc-btn">Nhật ký nhiệm vụ</button>
+    <button id="btnPauseSettings" class="mc-btn">Tuỳ chọn</button>
+    <button id="btnPauseMenu" class="mc-btn">Lưu &amp; về menu chính</button>
+    <p class="foot">Tiến trình được tự động lưu.</p>
+  </div>
+</div>
+<div id="confirmBox" class="screen top dim">
+  <div class="menu-panel"><h2 id="confirmTitle"></h2><p id="confirmText"></p>
+    <div class="row"><button id="btnConfirmNo" class="mc-btn">Huỷ</button><button id="btnConfirmYes" class="mc-btn danger">Đồng ý</button></div>
+  </div>
+</div>
+
+<!-- ================= Modals ================= -->
+<div id="inventory" class="screen dim">
+  <div class="menu-panel inv">
+    <div class="inv-head"><h2>Túi đồ & Chế tạo</h2><button class="mc-btn small" data-close="inventory">✕ (I)</button></div>
+    <div class="inv-cols">
+      <div><p class="sub">Nhấp một ô rồi nhấp ô khác để đổi chỗ. Hàng dưới là hotbar (1–9).</p><div id="invGrid" class="grid"></div><div id="invHotbar" class="grid hb"></div></div>
+      <div><h3>Chế tạo</h3><div id="recipes"></div></div>
+    </div>
+  </div>
+</div>
+<div id="questLog" class="screen dim">
+  <div class="menu-panel wide"><div class="inv-head"><h2>Nhật ký nhiệm vụ</h2><button class="mc-btn small" data-close="questLog">✕ (J)</button></div><div id="questList"></div></div>
+</div>
+<div id="puzzle" class="screen dim">
+  <div class="menu-panel puzzle">
+    <div class="inv-head"><h2>Câu đố lớp 1 <small id="pzProgress"></small></h2><button class="mc-btn small" data-close="puzzle">Để sau</button></div>
+    <div class="pz-ask"><img id="pzAsker" alt=""><div><small id="pzAskerName"></small><p id="pzQuestion"></p></div></div>
+    <div id="pzOptions"></div>
+    <div id="pzFeedback" class="pz-feedback"></div>
+  </div>
+</div>
+<div id="contract" class="screen dim">
+  <div class="menu-panel contract">
+    <div class="inv-head"><h2>📜 Hợp đồng lao động</h2><button class="mc-btn small" data-close="contract">Để sau</button></div>
+    <div id="contractScroll">
+      <h3>HỢP ĐỒNG THUÊ NÔNG DÂN HẠNG SANG</h3>
+      <p class="fic">(Văn bản hư cấu trong trò chơi — không phải hợp đồng thật, không thu thập thông tin cá nhân.)</p>
+      <p><b>Bên A:</b> Đại diện Chính phủ Mỹ (phiên bản khối vuông).<br><b>Bên B:</b> Ông Dôn — thợ xây, thợ mỏ, người tìm ra mỏ vàng dưới đấu trường.</p>
+      <p><b>Điều 1.</b> Bên A đã nghe về mỏ vàng của Bên B và vô cùng ấn tượng.</p>
+      <p><b>Điều 2.</b> Vì vậy, Bên A quyết định KHÔNG mua vàng. Bên A thuê Bên B làm <b>nông dân</b>. Không có điều khoản giải thích lý do.</p>
+      <p><b>Điều 3.</b> Bên B được chuyển tới <b>Bộ lạc Hạnh và Phúc</b>, nơi có ruộng lúa, bò, lợn, gà và một người tên Phúc kể chuyện cười rất dở.</p>
+      <p><b>Điều 4.</b> Bên B cam kết: cày đất bằng cuốc, gieo hạt bằng tay, tưới bằng bình, và kiên nhẫn chờ lúa chín. Cấm đào lúa bằng cuốc chim.</p>
+      <p><b>Điều 5.</b> Thù lao: niềm vui lao động, không khí trong lành và bánh mì không giới hạn (tự làm).</p>
+      <p><b>Điều 6.</b> Vàng đã đào vẫn thuộc về Bên B. Bên A chỉ "mượn ngắm" một lúc.</p>
+      <p><b>Điều 7.</b> Bạn thân Lôn được phép đến thăm bất cứ lúc nào, với điều kiện không chém lúa.</p>
+      <p><b>Điều 8.</b> Hợp đồng có hiệu lực ngay khi Bên B ký tên bên dưới. Không có kỳ nghỉ. Thật đấy.</p>
+      <p class="end">— Hết hợp đồng —</p>
+    </div>
+    <label class="chkline"><input id="contractCheck" type="checkbox" disabled> Tôi đã đọc toàn bộ hợp đồng và đồng ý trở thành nông dân.</label>
+    <div class="sign-row"><canvas id="signPad" width="460" height="110"></canvas><button id="btnClearSign" class="mc-btn small">Xoá chữ ký</button></div>
+    <p id="contractStatus" class="sub"></p>
+    <button id="btnSign" class="mc-btn big" disabled>✍ Ký hợp đồng</button>
+  </div>
+</div>
+<div id="loseBox" class="screen dim">
+  <div class="menu-panel"><h2 class="red">LÔN BỊ HẠ GỤC</h2><p id="loseText"></p><p class="sub">Mẹo: chờ đối thủ giơ kiếm (tia đỏ) rồi nhấn <kbd>F</kbd> để né, sau đó phản công.</p><button id="btnRetry" class="mc-btn big">⚔ Đấu lại</button></div>
+</div>
+<div id="chapterDone" class="screen dim">
+  <div class="menu-panel"><h2 id="ccTitle" class="gold"></h2><p id="ccSub" class="big-sub"></p><p id="ccNext" class="sub"></p><button id="btnCcNext" class="mc-btn big">Tiếp tục ▶</button></div>
+</div>
+<div id="endingScreen" class="screen">
+  <div class="ending">
+    <h1>THE END</h1><h2>HUYỀN THOẠI DÔN &amp; LÔN</h2>
+    <p>Từ ngôi làng nhỏ, qua bộ lạc bí ẩn, hẻm vực, đền câu đố, đấu trường, mỏ vàng... đến cánh đồng của Hạnh và Phúc.</p>
+    <div class="row"><button id="btnEndReplay" class="mc-btn">⟲ Chơi lại cốt truyện</button><button id="btnEndExplore" class="mc-btn big">🌍 Tiếp tục khám phá thế giới</button><button id="btnEndMenu" class="mc-btn">⌂ Quay lại menu chính</button></div>
+  </div>
+</div>
+<div id="part2Ending" class="screen">
+  <div class="ending p2end">
+    <h2 class="p2t1">MINECRAFT: DÔN &amp; LÔN — PART II</h2>
+    <h1>THE SKULL ISLAND</h1>
+    <h2 class="p2tbc">TO BE CONTINUED...</h2>
+    <p>Luffy Đạt và Zoro Sơn đã chịu thua và được đưa đi chữa trị. Lôn giữ lại Song Hỏa. Kho vàng và dầu mỏ giờ thuộc quyền tiếp quản của Washington.</p>
+    <div class="row"><button id="btnP2Explore" class="mc-btn big">🌍 Tiếp tục khám phá đảo</button><button id="btnP2Menu" class="mc-btn">⌂ Quay lại menu chính</button></div>
+  </div>
+</div>
+<div id="part3Ending" class="screen">
+  <div class="ending p3end">
+    <h2 class="p2t1">MINECRAFT: DÔN &amp; LÔN — PART III</h2>
+    <h1>THE ISLAND CONSPIRACY</h1>
+    <h2 class="p2tbc">HẾT PHẦN 3 — TO BE CONTINUED...</h2>
+    <p>Hòn đảo đã được giải phóng, nhưng Salaza cùng Mr. X và Iron Man đã biến mất. Lôn bay đến Hà Nội trong đêm. Sâu dưới lòng đất Đồng Nai, một căn cứ bí mật đang thức giấc...</p>
+    <p class="sub">Phần 4 sẽ bắt đầu từ đây.</p>
+    <div class="row"><button id="btnP3Explore" class="mc-btn big">🌍 Tiếp tục khám phá đảo</button><button id="btnP3Credits" class="mc-btn">★ Credits</button><button id="btnP3Menu" class="mc-btn">⌂ Quay lại menu chính</button></div>
+  </div>
+</div>
+
+<div id="loading" class="screen show">
+  <div class="menu-panel"><h1 class="logo small"><span>MINECRAFT</span><em>DÔN &amp; LÔN</em></h1><div class="pbar big"><i id="loadFill"></i></div><p id="loadText">Đang tải...</p></div>
+</div>
+<div id="errorBox" class="screen top">
+  <div class="menu-panel"><h2 class="red" id="errTitle"></h2><p id="errFix"></p><button class="mc-btn" onclick="location.reload()">Tải lại trang</button></div>
+</div>
+
+<script>/* [C] 27/11 offline cache (../sw.js): every model / map / music file is downloaded once and kept, so mobile data is spent only the first time. ?nosw turns it off */
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !/[?&]nosw\b/.test(location.search)) {
+  navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(function (e) { console.warn('[sw]', e); });
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () { });
+}</script>
+<script src="../three.min.js"></script>
+<script src="src/paths_d.js"></script><!-- [D 10/12] GitHub Pages: '/game/...' model URLs sent relative to the page when the game is not at the site root; ?nopathfix = off -->
+<script src="src/mobile_c.js"></script><!-- [C] phone mode (touch devices / ?mobile): textures capped at 512, no MSAA, no warm-up; ?nomobile turns it off -->
+<script src="src/util.js"></script>
+<script src="src/lightpool_c.js"></script><!-- [C] constant point/spot light count: no shader recompiles (freezes) when effects add lights, ?nolightpool turns it off -->
+<script src="src/assets.js"></script>
+<script src="src/sounds.js"></script>
+<script src="src/blocks.js"></script>
+<script src="src/textures.js"></script>
+<script src="src/world.js"></script>
+<script src="src/envmap.js"></script>
+<script src="src/memory_c4.js"></script><!-- [C4] G.WorldMem.disposeWorld: frees a world's chunk meshes / model-map holder / details (JS heap + GPU), ?nowormem turns it off -->
+<script src="src/worldgen.js"></script>
+<script src="src/island.js"></script>
+<script src="src/re4island.js"></script>
+<script src="src/vietnam.js"></script>
+<script src="src/part4environment.js"></script>
+<script src="src/characters.js"></script>
+<script src="src/chars_c.js"></script><!-- [C] block characters: static parts merged per joint+material (FPS), ?nocharmerge turns it off -->
+<script src="src/part2models.js"></script>
+<script src="src/ultraman.js"></script>
+<script src="src/part3models.js"></script>
+<script src="src/guns_c.js"></script><!-- [C] real rifle (Quaternius CC0) for kiểm lâm / lính Mỹ, ?oldgun keeps the block one -->
+<script src="src/p3assets.js"></script>
+<script src="src/glb.js"></script>
+<script src="src/modelcache_b.js"></script><!-- [B] G.ModelCacheB: preload / prebuild / warm / release / stats for character models (parse each GLB once), ?nomodelcache turns it off -->
+<script src="src/humanrig.js"></script><!-- [A] provides G.loadModelFile, used by the villager and animal models -->
+<script src="src/npc_a.js"></script><!-- [A] rigged villagers; ?blocknpc keeps the block ones -->
+<script src="src/vehicles_c.js"></script><!-- [C] real MH-60L for cutscenes + helipad -->
+<script src="src/truongsa_map.js"></script>
+<script src="src/hanoi_map.js"></script><!-- [C] Hanoi hall model dressing -->
+<script src="src/bosses_c.js"></script><!-- [C] real boss models (Mr. X 1/2 ...), ?oldboss keeps the old ones -->
+<script src="src/ambience_c.js"></script><!-- [C] map life + light (birds, butterflies, motes; Part 3 brighter), ?noamb turns it off -->
+<script src="src/credits_c.js"></script><!-- [C] model authors on the Credits screen (CC BY attribution) -->
+<script src="src/npcs_c.js"></script><!-- [C] Bé Tí / Hạnh / Phúc real models (user picks 23/11), ?oldnpc keeps the block ones -->
+<script src="src/entities.js"></script>
+<script src="src/player.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/audio_c.js"></script><!-- [C] user-approved sounds 26/11: cine variants P2-4, boss roars, zone music + ambience (outputs/music/v2), ?oldaudio -->
+<script src="src/inventory.js"></script>
+<script src="src/blocksystem.js"></script>
+<script src="src/save.js"></script>
+<script src="src/dialogue.js"></script>
+<script src="src/quests.js"></script>
+<script src="src/parkour.js"></script>
+<script src="src/puzzle.js"></script>
+<script src="src/combat-core.js"></script>
+<script src="src/clip_contacts.js"></script><!-- [D 09/12] G.ClipContacts: measured contact frames of the UAL attack clips (pipeline/measure_contacts.js) -->
+<script src="src/parry.js"></script><!-- [C] RE parry port (tap C parry, G sharpen, posture, finisher), ?oldparry turns it off -->
+<script src="src/weapons.js"></script>
+<script src="src/lonarmor.js"></script>
+<script src="src/main_c.js"></script><!-- [C] Dôn / Lôn / Nhôn / Chôn real FaceWrapV2 models with UAL clips, ?blockchars keeps the block friends -->
+<script src="src/navigation.js"></script>
+<script src="src/bossfight.js"></script>
+<script src="src/takedown_d.js"></script><!-- [D 09/12] takedown kicks on the parry finisher, soldiers only (trial), ?oldfinisher = old KẾT LIỄU -->
+<script src="src/combat.js"></script>
+<script src="src/farm.js"></script>
+<script src="src/story.js"></script>
+<script src="src/part2.js"></script>
+<script src="src/part3.js"></script>
+<script src="src/talos.js"></script>
+<script src="src/cameraman.js"></script>
+<script src="src/tvman.js"></script>
+<script src="src/bosses_h1.js"></script><!-- [E] real models: goblin grunts, robot guards, witch, Zoro P1 -->
+<script src="src/bosses_h2.js"></script><!-- [F] real models: Ultra-Man, Talos, Camera Man, TV Man, scrap giant -->
+<script src="src/army_c.js"></script><!-- [C] US soldiers = real US Marine model + rifle, ?oldarmy keeps the block ones -->
+<script src="src/police_c.js"></script><!-- [C] P4: unarmed mobile police at the school gate + market, armed guards at the Hanoi hall gate, ?oldpolice turns it off -->
+<script src="src/touch_c.js"></script><!-- [C] phone / tablet touch controls (joystick, swipe camera, buttons), ?notouch turns them off, ?touch forces them -->
+<script src="src/part4.js"></script>
+<script src="src/trailer.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/perf_d.js"></script><!-- [D 10/12] weak machines: characters out of view / in the fog not drawn, integrated GPU -> "med" preset, kick clips sampled ahead; ?noperfd = off -->
+<script src="src/sandbox_bosses_d.js"></script><!-- [D 10/12] Sandbox: O = boss picker (try every boss / the takedown on them), ?nosbboss = off -->
+<script src="src/game.js"></script>
+<script src="tests/ultraman-preview.js"></script>
+<script src="tests/lon-armor-preview.js"></script>
+<script>
+  window.addEventListener('error', e => console.error('[global]', e.message));
+  new G.GameApp().boot();
+</script>
+</body>
+</html>
