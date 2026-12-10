@@ -1,0 +1,23 @@
+Background music — all tracks are CC0 (public domain), downloaded from opengameart.org.
+Credit is not required, but here are the sources:
+
+menu.ogg        Calm1 - A Place I Call Home       Juhani Junkala, JRPG Music Pack #4 [Calm]
+calm.ogg        Calm3 - Peaceful Days             Juhani Junkala, JRPG Music Pack #4 [Calm]
+town.ogg        Town1 - Home Town                 Juhani Junkala, JRPG Music Pack #2 [Towns]
+temple.ogg      Town2 - Where Time Stands Still   Juhani Junkala, JRPG Music Pack #2 [Towns]
+islandtown.ogg  Town3 - Sunshine Coast            Juhani Junkala, JRPG Music Pack #2 [Towns]
+explore.ogg     Exploration1 - Grasslands         Juhani Junkala, JRPG Music Pack #1 [Exploration]
+cave.ogg        Exploration3 - Tha'el Mines       Juhani Junkala, JRPG Music Pack #1 [Exploration]
+tense.ogg       Exploration5 - Sneaking Around    Juhani Junkala, JRPG Music Pack #1 [Exploration]
+island.ogg      Exploration6 - Tropical Island    Juhani Junkala, JRPG Music Pack #1 [Exploration]
+battle.mp3      JRPG Epic Rock Battle Theme #1 (loop)   HydroGene
+boss.ogg        Chiptune Battle Music (loop)            pmiller
+
+https://opengameart.org/content/jrpg-pack-4-calm
+https://opengameart.org/content/jrpg-pack-2-towns
+https://opengameart.org/content/jrpg-pack-1-exploration
+https://opengameart.org/content/jrpg-epic-rock-battle-theme-1
+https://opengameart.org/content/chiptune-battle-music
+
+To change the music of a zone, replace the file with the same name (keep the name). The game streams these
+files at runtime from the "music" folder next to lafm.html; if the folder is missing the game simply has no music.
